@@ -1,0 +1,5 @@
+package Creational.DependencyInjection;
+
+public interface NotificationService {
+    void send(String message);
+}
