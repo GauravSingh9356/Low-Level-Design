@@ -7,7 +7,7 @@ public class OrderPlacedState implements OrderState{
     }
 
     public void cancel(OrderContext context) {
-        context.setState(new CancelledState());
+        context.setState(new CancelState());
         System.out.println("Order has been cancelled.");
     }
 
